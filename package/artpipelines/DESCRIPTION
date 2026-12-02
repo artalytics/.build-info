@@ -1,6 +1,6 @@
 Package: artpipelines
 Title: Art Pipelines
-Version: 0.28.2
+Version: 0.29.0
 Authors@R: 
     person(given = "Bobby",
            family = "Fatemi",
@@ -23,9 +23,9 @@ Imports:
   artcdn (>= 0.3.0),
   artcore (>= 1.5.5),
   artcurator (>= 0.14.0),
-  artprocreate (>= 0.5.2),
-  artutils (>= 0.37.0),
-  artpixeltrace (>= 0.18.0),
+  artprocreate (>= 0.5.6),
+  artutils (>= 0.38.1),
+  artpixeltrace (>= 0.19.0),
   rdstools,
   av,
   checkmate (>= 2.1.0),
@@ -39,6 +39,7 @@ Imports:
   jsonlite,
   lubridate,
   magick,
+  parallel,
   processx,
   ps,
   stats,
