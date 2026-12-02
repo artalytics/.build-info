@@ -1,6 +1,6 @@
 Package: artcdn
 Title: CDN Storage Operations for DigitalOcean Spaces
-Version: 0.4.0
+Version: 0.4.1
 Authors@R:
     person("Bobby", "Fatemi", , "bobby@artalytics.app", role = c("aut", "cre"))
 Description: Centralized CDN storage operations for DigitalOcean Spaces buckets.
@@ -39,6 +39,7 @@ Suggests:
     knitr,
     quarto,
     rmarkdown,
+    webfakes,
     withr
 VignetteBuilder: quarto
 Config/roxygen2/version: 8.1.0
