@@ -1,6 +1,6 @@
 Package: artcdn
 Title: CDN Storage Operations for DigitalOcean Spaces
-Version: 0.4.1
+Version: 0.5.0
 Authors@R:
     person("Bobby", "Fatemi", , "bobby@artalytics.app", role = c("aut", "cre"))
 Description: Centralized CDN storage operations for DigitalOcean Spaces buckets.
@@ -21,11 +21,11 @@ Imports:
     digest,
     fs,
     httr2,
-    paws,
     paws.storage,
     R6,
     rdstools,
     rlang,
+    stats,
     stringr,
     yaml
 Remotes:
