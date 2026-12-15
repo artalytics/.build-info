@@ -1,0 +1,21 @@
+Package: curatortools
+Title: Tools for Artalytics Curation Workflows
+Version: 0.0.1
+Authors@R: 
+    person("Bobby", "Fatemi", , "bobby@artalytics.app", role = c("aut", "cre"))
+Description: Internal tools supporting art curation workflows on the
+    Artalytics platform.
+License: file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+URL: https://docs.artalytics.dev/r/curatortools,
+    https://github.com/artalytics/curatortools
+BugReports: https://github.com/artalytics/curatortools/issues
+Config/testthat/edition: 3
+Config/Needs/website: pkgdown, artalytics/templ.pkgdown
+Imports: 
+  lifecycle
+Suggests: 
+  testthat (>= 3.0.0),
+  covr
+Config/roxygen2/version: 8.1.0
