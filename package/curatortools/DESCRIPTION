@@ -1,6 +1,6 @@
 Package: curatortools
 Title: Tools for Artalytics Curation Workflows
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: 
     person("Bobby", "Fatemi", , "bobby@artalytics.app", role = c("aut", "cre"))
 Description: Internal tools supporting art curation workflows on the
@@ -15,6 +15,8 @@ SystemRequirements: ImageMagick++ (libmagick++-dev)
 Config/testthat/edition: 3
 Config/Needs/website: pkgdown, artalytics/templ.pkgdown
 Imports: 
+    base64enc,
+    brio,
     digest,
     fs,
     jsonlite,
