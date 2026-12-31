@@ -1,9 +1,11 @@
 Package: artcurator
 Title: Art Curation and Analysis Tools
-Version: 0.15.0
+Version: 0.16.0
 Authors@R:
     person("Bobby", "Fatemi", , "bobby@artalytics.app", role = c("aut", "cre"))
-Description: Tools for curating and analyzing art collections, including metadata management, image analysis, and collection insights.
+Description: Analyzes the visual style of an artwork using a bundled
+    methodology and taxonomy. Returns findings, supporting evidence in
+    original artwork coordinates and a record of the inspected views.
 License: file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
@@ -13,39 +15,32 @@ Config/testthat/edition: 3
 Config/Needs/website: pkgdown, artalytics/templ.pkgdown
 Imports:
     artcore (>= 1.5.4),
-    artgemini (>= 0.6.0.9000),
-    artopenai (>= 0.16.0),
+    artopenai (>= 0.19.0),
     base64enc,
     brio,
-    digest,
+    curatortools (>= 0.4.0),
     data.table,
-    artutils (>= 0.35.1),
-    ellmer (>= 0.4.0),
+    digest,
     fs,
-    httr2,
     jsonlite,
     jsonvalidate,
-    lifecycle,
-    magick,
-    rdstools,
+    rlang,
     stringr,
-    uuid
+    withr
 Suggests:
     covr,
     devtools,
+    httptest2,
     knitr,
     quarto,
     rmarkdown,
-    testthat (>= 3.0.0),
-    tinytex,
-    withr
+    testthat (>= 3.1.7),
+    tinytex
 Remotes:
     artalytics/artcore,
-    artalytics/artgemini,
     artalytics/artopenai,
-    artalytics/artutils,
-    r-data-science/rdstools
+    artalytics/curatortools
 VignetteBuilder: quarto
 Depends:
-    R (>= 4.6.1)
+    R (>= 4.6.0)
 Config/roxygen2/version: 8.1.0
