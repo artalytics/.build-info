@@ -1,6 +1,6 @@
 Package: artutils
 Title: Artalytics Toolkit
-Version: 0.39.1
+Version: 0.40.0
 Authors@R:
     person(given = "Bobby",
            family = "Fatemi",
@@ -21,7 +21,6 @@ Imports:
   rdstools,
   data.table,
   DBI,
-  digest,
   fs,
   jsonlite,
   jsonvalidate,
@@ -38,6 +37,7 @@ Depends:
   R (>= 4.1.0)
 Suggests:
   covr,
+  digest,
   knitr,
   later,
   quarto,
