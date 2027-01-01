@@ -1,6 +1,6 @@
 Package: artcurator
 Title: Art Curation and Analysis Tools
-Version: 0.16.0
+Version: 0.16.1
 Authors@R:
     person("Bobby", "Fatemi", , "bobby@artalytics.app", role = c("aut", "cre"))
 Description: Analyzes the visual style of an artwork using a bundled
@@ -18,7 +18,7 @@ Imports:
     artopenai (>= 0.19.0),
     base64enc,
     brio,
-    curatortools (>= 0.4.0),
+    curatortools (== 0.4.0),
     data.table,
     digest,
     fs,
@@ -39,7 +39,7 @@ Suggests:
 Remotes:
     artalytics/artcore,
     artalytics/artopenai,
-    artalytics/curatortools
+    artalytics/curatortools@v0.4.0
 VignetteBuilder: quarto
 Depends:
     R (>= 4.6.0)
