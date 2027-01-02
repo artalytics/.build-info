@@ -13,7 +13,16 @@ BugReports: https://github.com/artalytics/templ.rpkg/issues
 Config/testthat/edition: 3
 Config/Needs/website: pkgdown, artalytics/templ.pkgdown
 Imports: 
-  lifecycle
+  cli,
+  glue,
+  lifecycle,
+  rdstools,
+  rlang,
+  withr
+Remotes: 
+	artalytics/arthelpers,
+	r-data-science/rdstools
 Suggests: 
   testthat (>= 3.0.0),
+  arthelpers,
   covr
