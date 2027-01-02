@@ -1,6 +1,6 @@
 Package: artpixeltrace
 Title: Pixel Trace Authentication and Certificate Engine
-Version: 0.19.0
+Version: 0.20.0
 Authors@R: 
   person(
     given = "Bobby", 
@@ -50,7 +50,6 @@ Imports:
     OpenImageR,
     pdftools,
     rdstools,
-    rlang,
     scales,
     stringr
 Remotes:
